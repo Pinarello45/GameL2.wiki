@@ -56,8 +56,6 @@ playerXpos playerYpos playerXspeed playerYspeed PLAYER_SIZE
 
 eXpos eYpos eXspeed eYspeed ENEMY_SIZE enemies
 
-RIGHT_KEY LEFT_KEY DOWN_KEY UP_KEY rightKeyPreased leftKeyPreased downKeyPreased upKeyPreased
-
 starting playing score gameRun
 
 enemies array (enemies hold multiple objects for array)
