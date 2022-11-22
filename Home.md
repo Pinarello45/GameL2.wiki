@@ -83,3 +83,6 @@ The version control was helpful as I did lose some of my code somehow but that p
 Feedback:
 Miss sales told me to reskin everything to make it my original sprite.
 Ngakau Mckerchar told me to add key delay to make the game more difficult
+
+Tutorial i used to help:
+https://www.youtube.com/watch?v=Ltg1fl4Obgg
